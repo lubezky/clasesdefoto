@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clases de Foto | Tu nuevo grupo de amigos</title>
+  <title>Clases de foto | Tu nuevo grupo de amigos</title>
+  <meta name="description" content="Bienvenido a tu nuevo grupo de amigos de la fotografía. Donde las clases las damos todos y juntos aprendemos algo nuevo.">
+  <meta name="author" content="Sergio Lubezky">
   <style>
     body {
+      position: relative;
       font-family: system-ui, -apple-system, sans-serif;
       background-color: #faf9f6;
       color: #2c2c2c;
@@ -13,7 +16,18 @@
       padding: 0;
       line-height: 1.6;
     }
-    .container {
+    .bsd {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 1px;
+      color: #c8c8c8;
+      user-select: none;
+      z-index: 20;
+    }
+    .container, .wide {
       max-width: 960px;
       margin: 0 auto;
       padding: 2rem 1.5rem;
@@ -77,26 +91,61 @@
     .btn:hover {
       background-color: #4a4a4a;
     }
-    footer {
-      text-align: center;
-      margin-top: 3rem;
-      padding-top: 1.5rem;
+
+    /* Footer unificado al estilo de lomioeslafoto.com */
+    .site-footer {
       border-top: 1px solid #e5e5e5;
+      margin-top: 3rem;
+      padding: 2rem 0 1.5rem;
       font-size: 0.95rem;
-      color: #666;
+      color: #555;
+      background-color: #faf9f6;
     }
-    footer a {
+    .site-footer .wide {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+    .foot-top {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .site-footer a {
       color: #2c2c2c;
       text-decoration: none;
       font-weight: 600;
-      margin: 0 0.5rem;
     }
-    footer a:hover {
+    .site-footer a:hover {
       text-decoration: underline;
+    }
+    .legal {
+      margin: 1.5rem 0;
+      padding: 0.75rem 1rem;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+    .legal summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #2c2c2c;
+    }
+    .legal-body {
+      margin-top: 0.75rem;
+      line-height: 1.5;
+    }
+    .copy {
+      font-size: 0.85rem;
+      color: #777;
+      margin-top: 1rem;
     }
   </style>
 </head>
 <body>
+  <span class="bsd" lang="arc" title="B'Siyata D'Shmaya">BS"D</span>
 
   <div class="container">
     <header>
@@ -104,7 +153,7 @@
       <p class="subtitulo">
         Donde las clases las damos todos, nos reímos de las fotos movidas y juntos siempre aprendemos algo nuevo.
       </p>
-      <img id="foto-portada" class="hero-img" src="images/portada-arcos.jpg" alt="Fotografía destacada de la comunidad">
+      <img id="foto-portada" class="hero-img" src="img/portada-arcos.jpg" alt="Fotografía destacada de la comunidad">
     </header>
 
     <section class="card">
@@ -116,7 +165,7 @@
       <p>
         Nos juntamos a compartir miradas, echar un buen café, analizar fotos con cariño y descubrir ese detalle que hace que una imagen se quede contigo.
       </p>
-      <a href="#contacto" class="btn">¡Quiero sumarme a la próxima reunión!</a>
+      <a href="https://wa.me/525572022334?text=Hola%20Sergio%2C%20quiero%20sumarme%20a%20Clases%20de%20foto." class="btn">¡Quiero sumarme a la próxima reunión!</a>
     </section>
 
     <section>
@@ -125,29 +174,52 @@
         Retratos urbanos, puertas con historia, luces dramáticas y ángulos modernos que nos encontramos caminando.
       </p>
       <div class="galeria">
-        <img src="images/interior-puerta.jpg" alt="Hombre en la puerta rosa">
-        <img src="images/interior-porton.jpg" alt="Portón de cantera y madera">
-        <img src="images/interior-iglesia.jpg" alt="Interior de iglesia con luz dramática">
-        <img src="images/interior-edificio.jpg" alt="Edificio moderno en contrapicado">
+        <img src="img/interior-puerta.jpg" alt="Hombre en la puerta rosa">
+        <img src="img/interior-porton.jpg" alt="Portón de cantera y madera">
+        <img src="img/interior-iglesia.jpg" alt="Interior de iglesia con luz dramática">
+        <img src="img/interior-edificio.jpg" alt="Edificio moderno en contrapicado">
       </div>
     </section>
-
-    <footer>
-      <p>
-        Ecosistema Sergio Lubezky:
-        <a href="https://arteoptico.sergiolubezky.com">Arte Óptico (Obra 1/1)</a> ·
-        <a href="https://musica.sergiolubezky.com">Música</a> ·
-        <a href="#">Lo Mío es la Foto</a>
-      </p>
-    </footer>
   </div>
+
+  <footer class="site-footer">
+    <div class="wide">
+      <div class="foot-top">
+        <div>
+          <p><strong>Clases de foto</strong><br>Tu nuevo grupo de amigos de la fotografía, con Sergio Lubezky.</p>
+          <p><a href="mailto:sergio@lubezky.com">sergio@lubezky.com</a><br><a href="https://wa.me/525572022334?text=Hola%20Sergio%2C%20te%20escribo%20desde%20Clases%20de%20foto.">WhatsApp</a></p>
+          <p><a href="https://www.instagram.com/sergiolubezky/">Instagram</a> · <a href="https://www.facebook.com/sergiolubezky">Facebook</a></p>
+        </div>
+        <div>
+          <p><strong>Mis otros sitios</strong></p>
+          <p><a href="https://lubezky.com/">lubezky.com</a>, mi trabajo multidisciplinario.<br><a href="https://lomioeslafoto.com/">lomioeslafoto.com</a>, una foto y su historia.<br><a href="https://coachdefoto.com/">coachdefoto.com</a>, coaching y viajes fotográficos.<br><a href="https://lubezky.com/mapa/">Mi Huella</a>, mapa completo de mis proyectos.</p>
+        </div>
+      </div>
+      <details class="legal" id="privacidad">
+        <summary>Transparencia y políticas de privacidad</summary>
+        <div class="legal-body">
+          <p><strong>PRIMERO.- RESPONSABLE DE LA TRANSPARENCIA:</strong><br>Sergio Lubezky Américus, con domicilio en Fernando Espinoza 55, Colonia Santa Fe, Ciudad de México, C.P. 01210, México, emite el presente documento para informar a los usuarios sobre las políticas de navegación en nuestro sitio web, en cumplimiento con los principios de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
+          <p><strong>SEGUNDO.- POLÍTICA DE NO RECOPILACIÓN DE DATOS PERSONALES:</strong><br>Sergio Lubezky Américus informa de manera categórica que no recaba, almacena, trata ni transfiere ningún tipo de dato personal de los usuarios a través de este sitio web. Nuestra plataforma es de carácter exclusivamente informativo. Debido a esto:</p>
+          <ul>
+            <li>No contamos con formularios de registro, contacto ni suscripciones.</li>
+            <li>No solicitamos nombres, correos electrónicos, teléfonos, RFC ni datos de localización.</li>
+            <li>No empleamos herramientas informáticas ni cookies de seguimiento para perfilar o identificar a nuestros visitantes.</li>
+          </ul>
+          <p><strong>TERCERO.- ENLACES A TERCEROS O CONTACTO EXTERNO:</strong><br>En caso de que el usuario decida comunicarse de manera voluntaria con Sergio Lubezky Américus a través de medios externos (como mensajes de WhatsApp, correos electrónicos directos o mensajes en redes sociales), dichos datos se tratarán única y exclusivamente para dar respuesta a su consulta directa, destruyéndose de inmediato de nuestros registros una vez concluida la comunicación. Este sitio contiene enlaces a WhatsApp, Instagram, Facebook y a otros sitios de terceros, que se rigen por sus propios avisos de privacidad, y está alojado en GitHub Pages, que puede registrar datos técnicos de conexión, como la dirección IP, conforme a su propia política.</p>
+          <p><strong>CUARTO.- MEDIOS PARA ACLARACIONES:</strong><br>Cualquier duda o comentario respecto a esta política de transparencia puede ser dirigida al correo electrónico: <a href="mailto:sergio@lubezky.com">sergio@lubezky.com</a>.<br>Asimismo, se hace del conocimiento público que la autoridad encargada de vigilar el cumplimiento de los derechos de privacidad en el país es la Secretaría Anticorrupción y Buen Gobierno (SABG).</p>
+          <p><strong>QUINTO.- ACTUALIZACIÓN.</strong><br>Esta política se mantiene vigente y bajo revisión continua para garantizar que la plataforma no vulnere la privacidad de ningún usuario.<br>Última actualización: Octubre de 2026.</p>
+        </div>
+      </details>
+      <p class="copy">&copy; 2026 Sergio Lubezky. Fotografías y textos &copy; Sergio Lubezky, todos los derechos reservados.</p>
+    </div>
+  </footer>
 
   <script>
     // Selección aleatoria de portada sin cookies ni rastreo
     const fotosPortada = [
-      'images/portada-arcos.jpg',
-      'images/portada-salsas.jpg',
-      'images/portada-cocina.jpg'
+      'img/portada-arcos.jpg',
+      'img/portada-salsas.jpg',
+      'img/portada-cocina.jpg'
     ];
     const indiceAleatorio = Math.floor(Math.random() * fotosPortada.length);
     document.getElementById('foto-portada').src = fotosPortada[indiceAleatorio];
